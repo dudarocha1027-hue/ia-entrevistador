@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA Entrevistador</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.chat {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg {
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.bot {
+  background: #e6ecff;
+  align-self: flex-start;
+}
+
+.user {
+  background: #ffe4c4;
+  align-self: flex-end;
+}
+
+input {
+  width: 75%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: none;
+  background: #2b5cff;
+  color: white;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+  <h1>IA Entrevistador</h1>
+  <p>Simulador inteligente de entrevistas técnicas</p>
+
+  <div id="chat" class="chat"></div>
+
+  <div style="margin-top:15px;">
+    <input id="input" type="text" placeholder="Digite sua resposta...">
+    <button onclick="sendMessage()">Enviar</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
